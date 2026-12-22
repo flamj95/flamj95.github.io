@@ -1,12 +1,12 @@
 ---
 layout: page
-title: Writeups
+title: Write-ups
 permalink: /writeups/
 ---
 
 # Write-ups
 
-Here you can find some of my write-ups that I have written regarding several different corners of cybersecurity. These range from networking, penetration testing, infrastructure, Active Directory, and full on lab network deployments.
+These lab reports cover network design, Active Directory, security testing, and digital forensics. For a shorter overview, visit [Projects](/projects/).
 
 
 <h2>Capstone Project</h2>

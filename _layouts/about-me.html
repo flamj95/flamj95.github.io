@@ -9,9 +9,8 @@ layout: default
     <div class="col-lg-4">
       <div class="card" id="profile-card">
         <a href="/">
-          <img src="{{site.url}}{{site.baseurl}}/assets/img/{{ site.author_logo }}" class="profile-img" />
+          <img src="{{site.url}}{{site.baseurl}}/assets/img/{{ site.author_logo }}" class="profile-img" alt="{{ site.author }} – Home" />
         </a>
-        <p class="profile-bio">{{ site.subtitle }}</p>
 
         <h1 class="profile-name">{{ site.title }}</h1>
         <p class="profile-bio">{{ site.subtitle }}</p>
@@ -107,7 +106,7 @@ layout: default
         {% endif %}
 
         <p style="margin-top: 20px;">
-          <a class="btn btn-sm btn-dark" href="/assets/Joseph_Flammia_Resume_Finalized.pdf" target="_blank">
+          <a class="btn btn-sm btn-dark" href="/assets/Joseph_Flammia_Resume_Finalized.pdf?v=201939bc" target="_blank" rel="noopener">
             View Resume
           </a>
         </p>
@@ -132,20 +131,15 @@ layout: default
       <div class="card">
         <h1 class="card-title">Education</h1>
 
-        <h4 class="experience-title">Associate Degree in Cybersecurity</h4>
-        <h6 class="experience-info">Suffolk County Community College</h6>
-        <p class="experience-desc">
-          Completed two years of cybersecurity coursework focused on networking, systems administration,
-          digital forensics, security operations, and hands-on technical labs.
-        </p>
+        <h4 class="experience-title">Bachelor of Science in Cybersecurity</h4>
+        <h6 class="experience-info">University at Albany, SUNY • Expected May 2028</h6>
+        <p class="experience-desc">Cyber Defense concentration • GPA 3.8/4.0</p>
 
         <br />
 
-        <h4 class="experience-title">Cybersecurity Studies</h4>
-        <h6 class="experience-info">University at Albany</h6>
-        <p class="experience-desc">
-          Planned transfer for continued study in cybersecurity.
-        </p>
+        <h4 class="experience-title">Associate of Applied Science in Cybersecurity</h4>
+        <h6 class="experience-info">Suffolk County Community College • May 2026</h6>
+        <p class="experience-desc">Phi Theta Kappa member • GPA 3.6/4.0</p>
       </div>
 
       <!-- PROFESSIONAL EXPERIENCE -->
@@ -155,23 +149,12 @@ layout: default
         <h4 class="experience-title">Information Technology Office Assistant – Applications Department (Temporary)</h4>
         <h6 class="experience-info">Suffolk County Department of Social Services • June 2026 – Present</h6>
 
-        <p class="experience-desc">
-          Support the Applications Department by contributing to IT infrastructure initiatives,
-          enterprise system administration, and technical documentation.
-        </p>
-
         <ul class="experience-desc">
-          <li>Contribute to Active Directory planning, user and group organization, and access management best practices.</li>
-          <li>Develop disaster recovery planning documentation and recovery strategy recommendations.</li>
-          <li>Create technical documentation to support enterprise IT operations and future infrastructure planning.</li>
-          <li>Assist with Windows administration, software deployment, and system troubleshooting.</li>
-          <li>Support SQL-related initiatives within the Applications Department.</li>
-          <li>Collaborate with IT staff on infrastructure and operational improvement projects.</li>
+          <li>Built a PowerShell script to check Active Directory health across three domain controllers each week and report replication errors.</li>
+          <li>Review group memberships and evaluate SQL Server permissions to limit access by role.</li>
+          <li>Refactor legacy Visual Basic code and update the user interface for an internal inventory application.</li>
+          <li>Document IT project procedures and disaster recovery processes.</li>
         </ul>
-
-        <p class="experience-desc">
-          <strong>Technologies:</strong> Active Directory, Windows Server, Windows 11, SQL, Microsoft Office, Technical Documentation, Disaster Recovery Planning
-        </p>
       </div>
 
       <div class="card">

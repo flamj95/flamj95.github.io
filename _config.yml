@@ -1,7 +1,7 @@
 title: Joseph Flammia
-subtitle: A Cybersecurity portfolio created to demonstrate networking skills, infrastructure, vulnerability assessment, Active Directory, security operations, projects, and more.
+subtitle: Cybersecurity student at the University at Albany
 description: >- # this means to ignore newlines until "baseurl:"
-  devlopr-jekyll is a beautiful Jekyll Theme Built For Developers, which is optimized for speed and readability.
+  Joseph Flammia’s cybersecurity portfolio features an enterprise network lab, Active Directory projects, vulnerability assessments, and digital forensics investigations.
 
 url: "https://flamj95.github.io" # the base hostname & protocol for your site, e.g. https://example.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -11,7 +11,7 @@ urls:
     - text: Home
       url: /
     - text: About
-      url: /about
+      url: /about/
     #- text: Blog
       #url: /blog
     #- text: Gallery
@@ -21,7 +21,7 @@ urls:
     - text: Projects
       url: /projects/
     - text: Contact
-      url : /contact
+      url : /contact/
     - text: Write-ups
       url : /writeups/
     - text: Resume
@@ -33,11 +33,12 @@ urls:
 
 author_logo: headshot.jpeg
 author: Joseph Flammia
-author_bio: Hi, my name is Joseph Flammia. I am a student currently studying cybersecurity. I have just finished my two years at Suffolk County Community College, and plan on transferring to the University At Albany for my next semester. This site was made to showcase the cybersecurity skills I have learned!
+author_bio: >-
+  I’m studying cyber defense at the University at Albany and working in the Applications Department at Suffolk County Social Services. At work, I use PowerShell to automate Active Directory checks. In my home lab, I build and test networks, investigate security issues, and document what I find.
 author_email: "josephflammia12@outlook.com"
 author_location: USA
 #author_website_url: "https://sujaykundu.com"
-typewrite-text: This website's purpose is to display my cybersecurity skills I have learned.
+typewrite-text: "Cybersecurity student at UAlbany | CompTIA CySA+ and Security+"
 hero_cover_img: sample_cover.jpg # replace this for changing homepage cover (eg. try cover.jpeg). Image should be in /assets/img
 
 # Experiences
@@ -82,7 +83,7 @@ author_project_details:
 github_username:  flamj95
 instagram_username: joe.flammia
 # facebook_username: johndoe
-linkedin_username: joseph-flammia-374a81396
+linkedin_username: joseph-flammia
 # behance_username: johndoe
 # medium_username: johndoe
 # telegram_username: johndoe
